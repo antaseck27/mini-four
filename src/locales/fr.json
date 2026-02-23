@@ -1,0 +1,186 @@
+{
+  "navbar": {
+    "menu": "Menu",
+    "toggleThemeLabel": "Changer le theme",
+    "lightMode": "Mode clair",
+    "darkMode": "Mode sombre",
+    "reserve": "Reserver",
+    "openMenu": "Ouvrir le menu mobile",
+    "switchToEnglish": "Switch to English",
+    "switchToFrench": "Passer en francais",
+    "switchToLight": "Passer en mode clair",
+    "switchToDark": "Passer en mode sombre",
+    "officialLogo": "logo officiel",
+    "toggleLanguageLabel": "Changer de langue"
+  },
+  "hero": {
+    "eyebrow": "Mini-fours sucres, sales et gateaux signature",
+    "title": "Le gout qui sublime vos evenements.",
+    "subtitle": "Nafissa Dabakh Service, l'experience gourmande haut de gamme.",
+    "descSuffix": "Carrousel 3D pleine largeur avec transitions fluides et style premium.",
+    "viewMenu": "Voir le menu",
+    "reserveNow": "Reserver maintenant",
+    "slideLabel": "Diapositive",
+    "slideTitles": [
+      "Gateau signature premium",
+      "Preparation artisanale",
+      "Mini-fours evenementiels"
+    ]
+  },
+  "stats": {
+    "values": ["420+", "98%", "7j/7"],
+    "labels": ["evenements realises", "clients qui recommandent", "prise de commande rapide"]
+  },
+  "about": {
+    "eyebrow": "a propos",
+    "title": "Notre histoire, notre savoir-faire",
+    "cards": [
+      {
+        "title": "Histoire",
+        "text": "Naffissa Dabakh Service est nee d'une passion familiale pour la patisserie artisanale et les receptions elegantes a Dakar."
+      },
+      {
+        "title": "Savoir-faire",
+        "text": "Mini-fours sucres/sales, gateaux signatures et dressage premium realises avec une exigence de gout, presentation et regularite."
+      },
+      {
+        "title": "Differenciation",
+        "text": "Accompagnement de A a Z: conseil menu, personnalisation selon theme, livraison ponctuelle et finition sur place pour un rendu haut de gamme."
+      }
+    ]
+  },
+  "menuPack": {
+    "eyebrow": "notre menu signature",
+    "title": "Nos creations populaires",
+    "coverflow": "Coverflow 3D",
+    "prev": "Prec",
+    "next": "Suiv",
+    "recipe": "Recette artisanale et ingredients premium",
+    "add": "Ajouter",
+    "product": "Produit"
+  },
+  "catalog": {
+    "eyebrow": "collection signature",
+    "title": "Mini-fours et gateaux premium",
+    "productTexts": [
+      "Textures fines, glacages brillants et finitions haut de gamme pour buffets et ceremonies.",
+      "Collection de bouchees chic pour mariages, receptions corporate et soirees privees.",
+      "Creations sur mesure: wedding cake, entremets modernes et gateaux anniversaire de prestige."
+    ]
+  },
+  "process": {
+    "eyebrow": "processus 3d",
+    "title": "Comment nous preparons votre reception",
+    "steps": [
+      {
+        "title": "Brief evenement",
+        "text": "Tu partages date, volume et style. On construit la direction culinaire et visuelle."
+      },
+      {
+        "title": "Design du menu",
+        "text": "Selection mini-fours, gateaux et dressage premium inspire des references luxe."
+      },
+      {
+        "title": "Production et setup",
+        "text": "Fabrication artisanale, livraison ponctuelle et installation professionnelle sur place."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "inspirations visuelles",
+    "title": "Galerie mini-fours et gateaux",
+    "ariaPrefix": "Voir le texte pour",
+    "caption": "Creation signature pour receptions, mariages et evenements premium.",
+    "titles": ["Brunch premium", "Sweet table mariage", "Buffet sale elegant", "Desserts evenementiels"]
+  },
+  "whyUs": {
+    "eyebrow": "plus qu'un simple service traiteur",
+    "title": "Pourquoi ce positionnement marche",
+    "features": [
+      "Chef patissier dedie a ton evenement",
+      "Storytelling visuel de marque sur chaque buffet",
+      "Pieces montees et plateaux personnalises",
+      "Livraison et finition minute sur place"
+    ],
+    "services": [
+      "Commande en ligne",
+      "Pre-reservation",
+      "Service 7j/7",
+      "Organisation premium",
+      "Cuisine propre et controlee",
+      "Equipe de chefs experts"
+    ],
+    "testimony": "Temoignage",
+    "quote": "\"Effet waou immediat des l'arrivee\"",
+    "body": "\"Presentation magnifique, saveurs parfaites et service millimetre. Nos invites ont tout photographie avant de deguster.\"",
+    "author": "Sarah M. - evenement corporate"
+  },
+  "pricing": {
+    "eyebrow": "tarifs packs",
+    "title": "Packs clairs en FCFA",
+    "cta": "Commander maintenant",
+    "packs": [
+      {
+        "name": "Pack 25 Pers",
+        "price": 75000,
+        "subtitle": "Ideal anniversaires intimes",
+        "items": ["60 mini-fours sucres", "40 mini-fours sales", "1 gateau signature"]
+      },
+      {
+        "name": "Pack 50 Pers",
+        "price": 140000,
+        "subtitle": "Parfait pour ceremonies",
+        "items": ["120 mini-fours sucres", "80 mini-fours sales", "2 gateaux signature"]
+      },
+      {
+        "name": "Pack 100 Pers",
+        "price": 260000,
+        "subtitle": "Format evenement premium",
+        "items": ["250 mini-fours sucres", "180 mini-fours sales", "4 gateaux signature"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "reservation",
+    "title": "Transforme ta prochaine reception en experience gastronomique visuelle.",
+    "desc": "Envoie la date, le nombre d'invites et le style de ton evenement. Tu recois une proposition complete en moins de 24h.",
+    "contactLine": "Tel/WhatsApp: +221 77 689 94 05 • Localisation: Scat Urbam",
+    "ctaWhatsApp": "Commander sur WhatsApp",
+    "ctaCall": "Appeler maintenant",
+    "showSlogan": "Afficher le slogan",
+    "sloganTag": "Slogan",
+    "slogan": "Chaque bouchee raconte votre evenement.",
+    "imageAlt": "Dessert signature"
+  },
+  "legal": {
+    "eyebrow": "pages legales",
+    "title": "Mentions, confidentialite, CGV",
+    "cards": [
+      {
+        "title": "Mentions legales",
+        "text": "Naffissa Dabakh Service - Scat Urbam, Dakar. Contact: +221 77 689 94 05. Activite: Traiteur evenementiel, mini-fours et gateaux."
+      },
+      {
+        "title": "Politique de confidentialite",
+        "text": "Les donnees partagees via WhatsApp/formulaire servent uniquement au traitement des commandes et devis. Aucune revente des donnees personnelles."
+      },
+      {
+        "title": "CGV",
+        "text": "Validation de commande apres confirmation et acompte. Delais et conditions d'annulation communiques au devis selon la date d'evenement."
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Naffissa Dabakh service",
+    "brandDesc": "Mini-fours sucres et sales, gateaux signature et service traiteur pour vos evenements.",
+    "schedule": "Horaires",
+    "monSat": "Lundi - Samedi: 08h00 - 20h00",
+    "sunday": "Dimanche: 10h00 - 18h00",
+    "social": "Reseaux et livraison",
+    "googleBusiness": "Google Business",
+    "zone": "Zone de livraison: Scat Urbam et environs.",
+    "legal": "Mentions legales",
+    "privacy": "Politique de confidentialite",
+    "terms": "CGV"
+  }
+}

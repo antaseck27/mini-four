@@ -1,0 +1,186 @@
+{
+  "navbar": {
+    "menu": "Menu",
+    "toggleThemeLabel": "Change theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "reserve": "Book now",
+    "openMenu": "Open mobile menu",
+    "switchToEnglish": "Switch to English",
+    "switchToFrench": "Switch to French",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "officialLogo": "official logo",
+    "toggleLanguageLabel": "Change language"
+  },
+  "hero": {
+    "eyebrow": "Sweet/savory mini pastries and signature cakes",
+    "title": "The taste that elevates your events.",
+    "subtitle": "Nafissa Dabakh Service, premium gourmet experience.",
+    "descSuffix": "Full-width 3D carousel with smooth premium transitions.",
+    "viewMenu": "View menu",
+    "reserveNow": "Book now",
+    "slideLabel": "Slide",
+    "slideTitles": [
+      "Premium signature cake",
+      "Artisanal preparation",
+      "Event mini pastries"
+    ]
+  },
+  "stats": {
+    "values": ["420+", "98%", "7/7"],
+    "labels": ["events delivered", "clients who recommend us", "fast order response"]
+  },
+  "about": {
+    "eyebrow": "about",
+    "title": "Our story, our know-how",
+    "cards": [
+      {
+        "title": "Story",
+        "text": "Naffissa Dabakh Service was born from a family passion for artisanal pastries and elegant events in Dakar."
+      },
+      {
+        "title": "Craftsmanship",
+        "text": "Sweet/savory mini pastries, signature cakes, and premium plating made with strict quality, visual care, and consistency."
+      },
+      {
+        "title": "What makes us different",
+        "text": "End-to-end support: menu consulting, theme customization, on-time delivery, and on-site finishing for a premium result."
+      }
+    ]
+  },
+  "menuPack": {
+    "eyebrow": "our signature menu",
+    "title": "Our popular creations",
+    "coverflow": "3D coverflow",
+    "prev": "Prev",
+    "next": "Next",
+    "recipe": "Artisanal recipe and premium ingredients",
+    "add": "Add",
+    "product": "Item"
+  },
+  "catalog": {
+    "eyebrow": "signature collection",
+    "title": "Premium mini pastries and cakes",
+    "productTexts": [
+      "Fine textures, glossy glaze, and high-end finishes for buffets and ceremonies.",
+      "A chic bite-size selection for weddings, corporate receptions, and private parties.",
+      "Tailor-made creations: wedding cakes, modern entremets, and premium birthday cakes."
+    ]
+  },
+  "process": {
+    "eyebrow": "3d process",
+    "title": "How we prepare your event",
+    "steps": [
+      {
+        "title": "Event brief",
+        "text": "You share date, guest count, and style. We build the culinary and visual direction."
+      },
+      {
+        "title": "Menu design",
+        "text": "We curate mini pastries, cakes, and premium plating inspired by luxury references."
+      },
+      {
+        "title": "Production and setup",
+        "text": "Artisanal production, on-time delivery, and professional on-site installation."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "visual inspirations",
+    "title": "Mini pastries and cakes gallery",
+    "ariaPrefix": "See text for",
+    "caption": "Signature creation for receptions, weddings, and premium events.",
+    "titles": ["Premium brunch", "Wedding sweet table", "Elegant savory buffet", "Event desserts"]
+  },
+  "whyUs": {
+    "eyebrow": "more than a catering service",
+    "title": "Why this positioning works",
+    "features": [
+      "Dedicated pastry chef for your event",
+      "Visual brand storytelling on every buffet",
+      "Customized tiered cakes and trays",
+      "Delivery and final on-site finishing"
+    ],
+    "services": [
+      "Online order",
+      "Pre-booking",
+      "7/7 service",
+      "Premium organization",
+      "Clean, controlled kitchen",
+      "Expert chef team"
+    ],
+    "testimony": "Testimonial",
+    "quote": "\"Instant wow effect from the first look\"",
+    "body": "\"Stunning presentation, perfect flavors, and precise service. Our guests photographed everything before tasting.\"",
+    "author": "Sarah M. - corporate event"
+  },
+  "pricing": {
+    "eyebrow": "pack pricing",
+    "title": "Clear FCFA packs",
+    "cta": "Order now",
+    "packs": [
+      {
+        "name": "Pack 25 Guests",
+        "price": 75000,
+        "subtitle": "Ideal for intimate birthdays",
+        "items": ["60 sweet mini pastries", "40 savory mini pastries", "1 signature cake"]
+      },
+      {
+        "name": "Pack 50 Guests",
+        "price": 140000,
+        "subtitle": "Perfect for ceremonies",
+        "items": ["120 sweet mini pastries", "80 savory mini pastries", "2 signature cakes"]
+      },
+      {
+        "name": "Pack 100 Guests",
+        "price": 260000,
+        "subtitle": "Premium event format",
+        "items": ["250 sweet mini pastries", "180 savory mini pastries", "4 signature cakes"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "booking",
+    "title": "Turn your next event into a visual gourmet experience.",
+    "desc": "Send your date, guest count, and event style. You receive a full proposal within 24 hours.",
+    "contactLine": "Phone/WhatsApp: +221 77 689 94 05 • Location: Scat Urbam",
+    "ctaWhatsApp": "Order on WhatsApp",
+    "ctaCall": "Call now",
+    "showSlogan": "Show slogan",
+    "sloganTag": "Tagline",
+    "slogan": "Every bite tells your event story.",
+    "imageAlt": "Signature dessert"
+  },
+  "legal": {
+    "eyebrow": "legal pages",
+    "title": "Legal notice, privacy, terms",
+    "cards": [
+      {
+        "title": "Legal notice",
+        "text": "Naffissa Dabakh Service - Scat Urbam, Dakar. Contact: +221 77 689 94 05. Activity: Event catering, mini pastries, and cakes."
+      },
+      {
+        "title": "Privacy policy",
+        "text": "Data shared through WhatsApp/form is used only for handling orders and quotations. No resale of personal data."
+      },
+      {
+        "title": "Terms & conditions",
+        "text": "Order validation after confirmation and deposit. Deadlines and cancellation terms are shared in the quote based on event date."
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Naffissa Dabakh service",
+    "brandDesc": "Sweet and savory mini pastries, signature cakes, and catering service for your events.",
+    "schedule": "Opening hours",
+    "monSat": "Monday - Saturday: 08:00 - 20:00",
+    "sunday": "Sunday: 10:00 - 18:00",
+    "social": "Socials & delivery",
+    "googleBusiness": "Google Business",
+    "zone": "Delivery area: Scat Urbam and nearby zones.",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "terms": "Terms & conditions"
+  }
+}
